@@ -1,0 +1,328 @@
+
+body {
+    background: linear-gradient(#3e0e97, #140236, #09011a, #06001a);
+    font-family: Arial, sans-serif;
+}
+
+
+
+.lucasmanoel {
+    border: solid 3.5px #31bfd1;
+    border-radius: 50%;
+    width: 15vw;
+    margin-top: 3.5vw;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.lucasmanoel:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(49, 191, 209, 0.5);
+}
+
+.lucasbutton {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+}
+
+
+
+.lucasbox {
+    display: grid;
+    place-items: center;
+}
+
+.explicaçao {
+    border: solid 2px #31bfd1;
+    border-radius: 20%;
+    background-color: #180144;
+    margin-top: 2.5vw;
+    margin-left: 15vw;
+    margin-right: 15vw;
+    padding: 25px 40px;
+    display: grid;
+    place-items: center;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.explicaçao:hover {
+    transform: scale(1.025);
+    box-shadow: 0 0 20px rgba(49, 191, 209, 0.5);
+}   
+
+.h1ex {
+    color: #2fd6ec;
+    font-size: 2.5vw;
+    transition: transform 0.4s ease;
+}
+
+.h1ex:hover {
+    transform: scale(1.05);
+}
+
+.h2ex {
+    color: #32cfe3;
+    font-size: 1.5vw;
+    margin-top: 10px;
+    transition: transform 0.4s ease;
+}
+
+.h2ex:hover {
+    transform: scale(1.05);
+}
+
+.pex {
+    color: #32cfe3;
+    font-size: 1.2vw;
+    margin-top: 15px;
+    transition: transform 0.4s ease;
+}
+
+.pex:hover {
+    transform: scale(1.02);
+}
+
+
+
+.container {
+    display: grid;
+    place-items: center;
+    margin-top: 20px;
+}
+
+.butao {
+    background: linear-gradient(#31bfd1, #128fc0, #0d61c8, #071878,#360694);
+    background-size: 200% 200%;
+    color: #120135;
+    border: solid 2px #02095a;
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 1.2vw;
+    border-radius: 20px;
+    cursor: pointer;
+    animation: flutuar 1.5s ease-in-out infinite, gradientAnimation 5s ease infinite;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;  
+}
+
+@keyframes gradientAnimation {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+@keyframes flutuar {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(10px); }
+    100% { transform: translateY(0); }
+}
+
+.butao:hover {
+    animation-play-state: paused;
+    transform: scale(1.1);
+    box-shadow: 0 0 15px rgba(6, 87, 250, 0.5);
+}
+
+
+.containerlinguagem{
+    display: grid;
+    place-items: center;
+    margin-top: 5vw;
+    margin-right: 18.5vw;
+}
+
+.antesdelinguagens {
+    color: #32cfe3;
+    border: solid 2px #31bfd1;
+    border-radius: 20px;
+    background-color: #180144;
+    width: 3vw;
+    margin-top: 5vw;
+    margin-left: 15vw;
+    margin-right: 1.5vw;
+    padding: 1.5vw 1.5vw;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+.antesdelinguagens:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(49, 191, 209, 0.5);
+}
+
+.titulolinguagem {
+    color: #2fd6ec;
+    font-size: 2vw;
+    transition: transform 0.4s ease;
+}
+.titulolinguagem:hover {
+    transform: scale(1.05);
+}
+
+.linguagens {
+    color: #32cfe3;
+    border: solid 1px #31bfd1;
+    border-radius: 20px;    
+    background: radial-gradient(#071878, #032146, #140236);
+    width: 50vw;
+    min-height: 10vw;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;  
+    gap: 2.5vw;
+    align-items: center;      
+    flex-wrap: wrap;
+    list-style: none;          
+    margin-top: 3vw;
+    padding: 2.5vw 0;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+.linguagens:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(49, 191, 209, 0.5);
+}
+
+.js {
+    background: radial-gradient(#1b35c6,#0b21a1, #032146, #120135, #09011a);
+    border-radius: 10px;
+    border: none;
+    color: #24d4eb;
+    cursor: pointer;
+}
+
+.python {
+    background: radial-gradient(#1b35c6,#0b21a1, #032146, #120135, #09011a);
+    border-radius: 10px;
+    border: none;
+    color: #24d4eb;
+    cursor: pointer;
+}
+
+.html5 {
+    background: radial-gradient(#1b35c6,#0b21a1, #032146, #120135, #09011a);
+    border-radius: 10px;
+    border: none;
+    color: #24d4eb;
+    cursor: pointer;
+}
+
+.css3 {
+    background: radial-gradient(#1b35c6,#0b21a1, #032146, #120135, #09011a);
+    border-radius: 10px;
+    border: none;
+    color: #24d4eb;
+    cursor: pointer;
+}
+
+.imgjs, .imgpython, .imghtml {
+    width: 5vw;
+    margin: 1vw;
+    gap: 2.5vw;
+}
+
+.imgcss {
+    width: 5vw;
+    height: 5vw;
+    margin: 1vw;
+    gap: 2.5vw;
+}
+
+.linguagens li {
+    display: flex;             
+    flex-direction: column;    
+    align-items: center;       
+    gap: 0.5vw;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.linguagens li:hover {
+    transform: scale(1.1);
+}
+
+li {
+    font-family: Arial, sans-serif;
+    cursor: pointer;
+}
+
+.rodape {
+    background: #010d1c;
+    border-top: solid 2px  #8cd0da;
+    margin-top: 5vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.gitlink {
+    margin-top: 2.5vw;
+    margin-right: 38vw;
+    display: flex;
+    justify-content: center;  
+    gap: 1vw;
+    align-items: center;      
+    flex-wrap: wrap;
+    list-style: none; 
+}
+
+.butaogithub {
+    background: #052042;
+    border-radius: 50%;
+    height: 3vw;
+    width: 3vw;
+    border: none;
+    color: #000000;
+    cursor: pointer;
+    font-size: 1.2vw;
+    transition: transform 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;  
+    display: flex;
+    justify-content: center;    
+    align-items: center;
+}
+
+.butaogithub:hover {
+    transform: scale(1.1);
+    background-color: #08dad7;
+    box-shadow: 0 0 15px rgba(8, 218, 215, 0.5);
+}
+
+.imggithub {
+    border: radius: 50%;
+    width: 2vw;
+    height: 2vw;
+    margin: 0.5vw;
+}   
+
+.rodape h2, .rodape p {
+    text-align: left;
+    margin-right: 23vw;
+}
+
+.rodape p {
+    margin-top: 0.5vw;
+}
+
+.butaolinke {
+    background: #052042;
+    border-radius: 50%;
+    height: 3vw;
+    width: 3vw;
+    border: none;
+    color: #000000;
+    cursor: pointer;
+    font-size: 1.2vw;
+    transition: transform 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;  
+    display: flex;
+    justify-content: center;    
+    align-items: center;
+}
+
+.butaolinke:hover {
+    transform: scale(1.1);
+    background-color: #08dad7;
+    box-shadow: 0 0 15px rgba(8, 218, 215, 0.5);
+}
+
+.imglinkedin {
+    border: radius: 50%;
+    width: 2vw;
+    height: 2vw;
+    margin: 0.5vw;
+}

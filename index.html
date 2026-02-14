@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+    <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Curriculo e portifolio pessoal</title>
+            <link rel="stylesheet" href="indexstyle.css" type="text/css">
+            <script src="curriculojs.js" defer></script>
+        </head>
+        <body>
+            <div class="lucasbox">
+                <button class="lucasbutton" onclick="GoToInstagram()"><img src="lucasmanoel.png" alt="lucas manoel" class="lucasmanoel"></button>
+            </div>
+
+            <div class="explicaçao">
+                <h1 class="h1ex">Lucas Manoel</h1>
+                <h2 class="h2ex">Futuro desenvolvedor Back end</h2>
+                <p class="pex">Estudande do 3º periodo do curso desenvolvimento de sistemas
+                   integrado ao médio pelo Instituto Federal de Pernambuco campus jaboatão.</p>
+            </div>
+
+            <div class="container">
+                <button class="butao" type="button" onclick="GoForProjects()">Ver meus projetos ↑</button>
+            </div>
+
+                <div class="containerlinguagem">
+                    <h2 class="titulolinguagem">
+                        <b class="antesdelinguagens">&lt;/&gt;</b>
+                        Linguagens
+                    </h2>
+                </div>
+
+            <div class="botoes">
+                <ul class="linguagens">
+                    <li class="lijs">
+                        <button type="button" onclick="GoTojs()" class="js">
+                            <img src="js.png" alt="JavaScript" class="imgjs">
+                        </button>
+                        <span>JavaScript</span>
+                    </li>   
+
+                    <li class="lipython">
+                        <button type="button" onclick="GoToPython()" class="python">
+                            <img src="python.png" alt="Python" class="imgpython">
+                        </button>
+                        <span>python</span>
+                    </li>
+
+                    <li class="lihtml">
+                        <button type="button" onclick="GoToHtml()" class="html5">
+                            <img src="html5.png" alt="HTML5" class="imghtml">
+                        </button>
+                        <span>HTML5</span>
+                    </li>
+
+                    <li class="licss">
+                        <button type="button" onclick="GoToCss()" class="css3">
+                            <img src="css3.png" alt="CSS3" class="imgcss">
+                        </button>
+                        <span>CSS3</span>
+                    </li>
+                </ul>
+            </div>
+            <div class="rodape">
+                <div class="rodapetexto">
+                    <h2 style="color: aqua;">Lucas Manoel</h2>
+                    <p style="color: aqua;">&copy todos os direitos reservados</p>
+                </div>
+                <ul class="gitlink">
+                    <li>
+                        <button class="butaogithub" type="button" onclick="GoToGitHub()">
+                            <img  class="imggithub" src="imggithub.png" alt="github">
+                        </button>
+                    </li>
+
+                    <li>
+                        <button class="butaolinke" type="button" onclick="GoToLinkedIn()">
+                            <img class="imglinkedin" src="linkedin.png" alt="linkedin">
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </body>
+    </html>
